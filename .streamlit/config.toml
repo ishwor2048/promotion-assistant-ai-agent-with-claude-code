@@ -1,0 +1,42 @@
+# Theme for the Promotion Decision Agent (light/dark toggle stays available).
+# No web fonts are loaded, so the browser makes no third-party requests.
+
+[theme]
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+baseFontSize = 15
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+metricValueFontWeight = 650
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F6FA"
+textColor = "#111827"
+linkColor = "#4338CA"
+borderColor = "#E5E7EB"
+grayColor = "#6B7280"
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+orangeColor = "#D97706"
+violetColor = "#7C3AED"
+dataframeBorderColor = "#E5E7EB"
+dataframeHeaderBackgroundColor = "#F5F6FA"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B0F19"
+secondaryBackgroundColor = "#151A28"
+textColor = "#F3F4F6"
+linkColor = "#A5B4FC"
+borderColor = "#262D3F"
+grayColor = "#9CA3AF"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+orangeColor = "#FBBF24"
+violetColor = "#A78BFA"
+dataframeBorderColor = "#262D3F"
+dataframeHeaderBackgroundColor = "#151A28"
