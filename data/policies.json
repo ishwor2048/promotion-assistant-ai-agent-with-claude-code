@@ -1,0 +1,9 @@
+{
+  "policies": [
+    {
+      "source_id": "policy:promotion-approval",
+      "title": "Promotion approval",
+      "text": "Repeating a campaign below baseline contribution profit requires finance review. A result at or above baseline contribution profit supports considering a controlled test; it is not an approval."
+    }
+  ]
+}

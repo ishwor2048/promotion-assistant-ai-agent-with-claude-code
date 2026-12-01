@@ -1,0 +1,4 @@
+# Direct dependencies, pinned to the versions installed in .venv (Python 3.12.6).
+anthropic==2.15.0
+pytest==9.2.0
+streamlit==1.67.0
